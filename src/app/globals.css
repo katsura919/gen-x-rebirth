@@ -1,26 +1,32 @@
 @import "tailwindcss";
 
-:root {
-  --background: #ffffff;
-  --foreground: #171717;
-}
-
 @theme inline {
-  --color-background: var(--background);
-  --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
+  --color-lavender: #B8A9D0;
+  --color-turquoise: #3CBBB1;
+  --color-deep-lavender: #7B6A9B;
+  --color-deep-plum: #1E1A2B;
+  --color-warm-cream: #FAF7F5;
+  --color-warm-charcoal: #2D2A32;
+  --color-muted-rose: #D4A5A5;
+  --color-soft-sage: #B5C9C3;
+  --color-whisper-lavender: #EDE7F3;
+
+  --font-playfair: var(--font-playfair);
+  --font-libre: var(--font-libre);
 }
 
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
+:root {
+  /* No additional root variables needed if defined in @theme directly for v4, 
+     but keeping mapped variables for consistency if needed */
 }
 
 body {
-  background: var(--background);
-  color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+  background-color: var(--color-warm-cream);
+  color: var(--color-warm-charcoal);
+  font-family: var(--font-libre);
+}
+
+h1, h2, h3, h4, h5, h6 {
+  font-family: var(--font-playfair);
+  color: var(--color-deep-lavender);
 }
